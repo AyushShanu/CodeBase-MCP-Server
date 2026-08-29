@@ -42,14 +42,11 @@ coverage.xml
 
 # --- Type stubs and IDEs ---
 .idea/
-.vscode/
 *.swp
 *.swo
 .DS_Store
 
 # --- Secrets / runtime config ---
-.env
-.env.*
 !.env.example
 
 # --- Project data / indexes ---
@@ -59,3 +56,5 @@ data/clones/
 *.index
 *.pkl
 *.pickle
+config.bat
+node_modules
