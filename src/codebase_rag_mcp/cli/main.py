@@ -11,6 +11,7 @@ calls in ``main()`` -- see DECISIONS.md D-027.
 
 from __future__ import annotations
 
+import utils.session
 import argparse
 import importlib
 import sys
